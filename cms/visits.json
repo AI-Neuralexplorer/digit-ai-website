@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-11-29T09:04:49.904Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Mexico",
+      "countryCode": "MX",
+      "region": "Sinaloa",
+      "city": "Mazatlán",
+      "org": "Operbes, S.A. de C.V"
+    },
+    {
       "ts": "2026-11-29T08:43:16.395Z",
       "page": "/",
       "referrer": "https://www.google.com/",
