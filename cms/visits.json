@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-11-29T06:34:52.191Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "The Netherlands",
+      "countryCode": "NL",
+      "region": "Utrecht",
+      "city": "Nieuwegein",
+      "org": ""
+    },
+    {
       "ts": "2026-11-28T11:05:20.847Z",
       "page": "/",
       "referrer": "https://www.google.com/",
