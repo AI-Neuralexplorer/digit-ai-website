@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-02T08:06:32.063Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "region": "Buenos Aires",
+      "city": "San Juan Bautista",
+      "org": "Telecentro S.A. - Clientes Residenciales"
+    },
+    {
       "ts": "2026-12-01T20:38:37.937Z",
       "page": "/",
       "referrer": "",
