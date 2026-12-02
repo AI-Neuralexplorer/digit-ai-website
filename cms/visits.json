@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-02T14:33:05.347Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Germany",
+      "countryCode": "DE",
+      "region": "Bavaria",
+      "city": "Unterhaching",
+      "org": "VT-POOL 11 BRAS ber1005dihr001"
+    },
+    {
       "ts": "2026-12-02T10:51:18.490Z",
       "page": "/",
       "referrer": "",
