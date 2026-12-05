@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-05T05:35:13.885Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Indonesia",
+      "countryCode": "ID",
+      "region": "West Java",
+      "city": "Bogor",
+      "org": "Internet Rakyat"
+    },
+    {
       "ts": "2026-12-04T22:54:28.341Z",
       "page": "/",
       "referrer": "",
