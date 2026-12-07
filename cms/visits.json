@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-07T14:21:02.264Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Tajikistan",
+      "countryCode": "TJ",
+      "region": "Dushanbe",
+      "city": "Dushanbe",
+      "org": "CJSC INDIGO TAJIKISTAN"
+    },
+    {
       "ts": "2026-12-07T10:20:07.040Z",
       "page": "/",
       "referrer": "",
