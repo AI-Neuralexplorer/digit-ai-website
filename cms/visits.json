@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-10T00:05:32.128Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Peru",
+      "countryCode": "PE",
+      "region": "La Libertad",
+      "city": "La Esperanza",
+      "org": "America Movil Peru S.A.C"
+    },
+    {
       "ts": "2026-12-09T13:46:25.660Z",
       "page": "/",
       "referrer": "",
