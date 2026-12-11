@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-11T16:46:23.189Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Kazakhstan",
+      "countryCode": "KZ",
+      "region": "Karaganda",
+      "city": "Karaganda",
+      "org": "Kazakhtelecom Megaline Karaganda Network"
+    },
+    {
       "ts": "2026-12-11T12:41:47.585Z",
       "page": "/",
       "referrer": "https://www.google.com/",
