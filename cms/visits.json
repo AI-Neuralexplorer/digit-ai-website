@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-15T11:52:18.345Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Uzbekistan",
+      "countryCode": "UZ",
+      "region": "Tashkent",
+      "city": "Tashkent",
+      "org": "Uztelecom"
+    },
+    {
       "ts": "2026-12-15T06:29:03.952Z",
       "page": "/",
       "referrer": "https://www.google.com/",
