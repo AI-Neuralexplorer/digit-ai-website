@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-17T04:15:39.454Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "region": "Pichincha",
+      "city": "Quito",
+      "org": "Ufinet Ecuador Ufiec S.A"
+    },
+    {
       "ts": "2026-12-16T20:09:13.074Z",
       "page": "/",
       "referrer": "https://www.google.com/",
