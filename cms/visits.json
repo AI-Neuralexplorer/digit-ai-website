@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-17T23:27:11.757Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Indonesia",
+      "countryCode": "ID",
+      "region": "East Java",
+      "city": "Kediri",
+      "org": ""
+    },
+    {
       "ts": "2026-12-17T20:32:56.096Z",
       "page": "/",
       "referrer": "",
