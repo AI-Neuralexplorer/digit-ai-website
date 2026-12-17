@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-17T11:02:10.282Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Japan",
+      "countryCode": "JP",
+      "region": "Tokyo",
+      "city": "Minato-ku",
+      "org": "Japan Nation-wide Network of Softbank Corp."
+    },
+    {
       "ts": "2026-12-17T04:15:39.454Z",
       "page": "/",
       "referrer": "",
