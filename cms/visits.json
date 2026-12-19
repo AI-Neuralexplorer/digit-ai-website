@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-19T18:26:24.021Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Malta",
+      "countryCode": "MT",
+      "region": "Birkirkara",
+      "city": "Birkirkara",
+      "org": "EPIC MT"
+    },
+    {
       "ts": "2026-12-19T12:32:30.045Z",
       "page": "/",
       "referrer": "",
