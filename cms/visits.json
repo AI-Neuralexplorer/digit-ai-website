@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-21T21:51:30.349Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Kenya",
+      "countryCode": "KE",
+      "region": "Nairobi County",
+      "city": "Nairobi",
+      "org": ""
+    },
+    {
       "ts": "2026-12-21T20:20:25.589Z",
       "page": "/",
       "referrer": "https://www.bing.com/",
