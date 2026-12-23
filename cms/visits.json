@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-23T22:27:24.111Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "region": "Buenos Aires",
+      "city": "Llavallol",
+      "org": "Telefonica de Argentina"
+    },
+    {
       "ts": "2026-12-23T10:42:13.772Z",
       "page": "/",
       "referrer": "",
