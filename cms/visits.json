@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-23T10:42:13.772Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "United States",
+      "countryCode": "US",
+      "region": "Georgia",
+      "city": "Flowery Branch",
+      "org": "Google LLC"
+    },
+    {
       "ts": "2026-12-22T23:44:51.442Z",
       "page": "/",
       "referrer": "https://www.google.com/",
