@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-24T22:58:53.997Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "France",
+      "countryCode": "FR",
+      "region": "Île-de-France",
+      "city": "Aubervilliers",
+      "org": "Vultr Holdings, LLC"
+    },
+    {
       "ts": "2026-12-24T18:21:50.498Z",
       "page": "/",
       "referrer": "https://www.google.com/",
