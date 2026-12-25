@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-25T13:17:03.109Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Poland",
+      "countryCode": "PL",
+      "region": "Mazovia",
+      "city": "Warsaw",
+      "org": "The Constant Company, LLC"
+    },
+    {
       "ts": "2026-12-25T11:37:57.004Z",
       "page": "/",
       "referrer": "",
