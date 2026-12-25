@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-25T17:13:53.112Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "region": "Ceará",
+      "city": "Fortaleza",
+      "org": "Livenet Servicos De Comunicacao Multmidia Ltda ME"
+    },
+    {
       "ts": "2026-12-25T16:00:45.610Z",
       "page": "/",
       "referrer": "https://www.google.com/",
