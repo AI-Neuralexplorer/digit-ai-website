@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-25T16:00:45.610Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "region": "Cordoba",
+      "city": "Río Cuarto",
+      "org": "Apolo -Gold-Telecom-Per"
+    },
+    {
       "ts": "2026-12-25T13:17:03.109Z",
       "page": "/",
       "referrer": "",
