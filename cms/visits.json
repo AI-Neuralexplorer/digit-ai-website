@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-26T21:02:48.500Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Austria",
+      "countryCode": "AT",
+      "region": "Salzburg",
+      "city": "Zell am See",
+      "org": "Salzburg AG"
+    },
+    {
       "ts": "2026-12-26T11:40:07.843Z",
       "page": "/",
       "referrer": "https://www.google.com/",
