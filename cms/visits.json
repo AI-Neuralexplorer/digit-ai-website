@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-26T06:04:22.061Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Burkina Faso",
+      "countryCode": "BF",
+      "region": "Centre",
+      "city": "Ouagadougou",
+      "org": ""
+    },
+    {
       "ts": "2026-12-26T01:24:23.303Z",
       "page": "/",
       "referrer": "",
