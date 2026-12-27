@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-27T20:25:53.085Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "France",
+      "countryCode": "FR",
+      "region": "Provence-Alpes-Côte d'Azur",
+      "city": "Nice",
+      "org": "Free"
+    },
+    {
       "ts": "2026-12-27T19:54:07.624Z",
       "page": "/",
       "referrer": "",
