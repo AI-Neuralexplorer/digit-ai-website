@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-27T06:57:35.771Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "region": "Buenos Aires F.D.",
+      "city": "Buenos Aires",
+      "org": "Starlink Argentina SRL"
+    },
+    {
       "ts": "2026-12-26T23:56:36.381Z",
       "page": "/",
       "referrer": "",
