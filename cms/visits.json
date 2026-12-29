@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-29T12:51:51.966Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Japan",
+      "countryCode": "JP",
+      "region": "Tokyo",
+      "city": "Tokyo",
+      "org": "Japan Network Information Center"
+    },
+    {
       "ts": "2026-12-28T23:30:02.905Z",
       "page": "/",
       "referrer": "https://duckduckgo.com/",
