@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-30T11:46:32.599Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Ecuador",
+      "countryCode": "EC",
+      "region": "Guayas",
+      "city": "Guayaquil",
+      "org": "Ecuanet - Corporacion Ecuatoriana De Informacion"
+    },
+    {
       "ts": "2026-12-30T11:41:12.344Z",
       "page": "/",
       "referrer": "https://www.google.com/",
