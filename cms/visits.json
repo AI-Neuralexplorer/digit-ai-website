@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-30T11:41:12.344Z",
+      "page": "/",
+      "referrer": "https://www.google.com/",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Oman",
+      "countryCode": "OM",
+      "region": "Muscat",
+      "city": "Muscat",
+      "org": "OmanTel Telecommunication company LLC"
+    },
+    {
       "ts": "2026-12-30T01:31:33.032Z",
       "page": "/",
       "referrer": "",
