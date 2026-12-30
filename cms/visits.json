@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-30T20:48:39.283Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "United States",
+      "countryCode": "US",
+      "region": "Delaware",
+      "city": "Dover",
+      "org": "Verizon Business"
+    },
+    {
       "ts": "2026-12-30T19:01:46.569Z",
       "page": "/",
       "referrer": "",
