@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-31T05:26:20.586Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Brazil",
+      "countryCode": "BR",
+      "region": "São Paulo",
+      "city": "São Paulo",
+      "org": "Claro NXT Telecomunicacoes Ltda"
+    },
+    {
       "ts": "2026-12-31T03:31:27.052Z",
       "page": "/",
       "referrer": "",
