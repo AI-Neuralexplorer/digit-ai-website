@@ -1,6 +1,19 @@
 {
   "visits": [
     {
+      "ts": "2026-12-31T05:40:31.007Z",
+      "page": "/",
+      "referrer": "",
+      "utm_source": "",
+      "utm_medium": "",
+      "utm_campaign": "",
+      "country": "Germany",
+      "countryCode": "DE",
+      "region": "Saxony",
+      "city": "Falkenstein",
+      "org": "Hetzner"
+    },
+    {
       "ts": "2026-12-31T05:26:20.586Z",
       "page": "/",
       "referrer": "",
